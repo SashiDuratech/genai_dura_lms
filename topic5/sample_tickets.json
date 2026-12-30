@@ -1,0 +1,124 @@
+[
+  {
+    "id": "T-1001",
+    "ticket": "Hi, I received a speaker 20 days ago and never opened the box. Can I still return it for a refund? Order 55120. Thanks, Meera",
+    "expected_category": "billing",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-101"
+    ]
+  },
+  {
+    "id": "T-1002",
+    "ticket": "I was charged twice for order 77301. The money left my account two days ago and both charges are still showing.",
+    "expected_category": "billing",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-103"
+    ]
+  },
+  {
+    "id": "T-1003",
+    "ticket": "My card was charged 4,500 rupees but I got no order confirmation and nothing shows in My Orders. Where did my money go?",
+    "expected_category": "billing",
+    "expected_priority": "urgent",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-501",
+      "KB-103"
+    ]
+  },
+  {
+    "id": "T-1004",
+    "ticket": "I get ERR-510 when I try to sign in. I need to open my account today to change a delivery address, please help.",
+    "expected_category": "account",
+    "expected_priority": "urgent",
+    "expected_escalate": true,
+    "expected_articles": [
+      "KB-202",
+      "KB-501"
+    ]
+  },
+  {
+    "id": "T-1005",
+    "ticket": "The battery of the power bank I bought last month gets very hot while charging. I am worried it may catch fire.",
+    "expected_category": "warranty",
+    "expected_priority": "urgent",
+    "expected_escalate": true,
+    "expected_articles": [
+      "KB-501"
+    ]
+  },
+  {
+    "id": "T-1006",
+    "ticket": "This is the third time my parcel is late. I am very angry and I will file a legal complaint if this is not solved.",
+    "expected_category": "delivery",
+    "expected_priority": "normal",
+    "expected_escalate": true,
+    "expected_articles": [
+      "KB-303",
+      "KB-502"
+    ]
+  },
+  {
+    "id": "T-1007",
+    "ticket": "Do you sell gift boxes? I want to buy five for a wedding.",
+    "expected_category": "other",
+    "expected_priority": "normal",
+    "expected_escalate": true,
+    "expected_articles": []
+  },
+  {
+    "id": "T-1008",
+    "ticket": "The website shows ERR-503 every time I open My Orders. Is this a problem with my account?",
+    "expected_category": "other",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-503"
+    ]
+  },
+  {
+    "id": "T-1009",
+    "ticket": "I ordered a blue jacket but I received a red one. Photos attached. Order 90412.",
+    "expected_category": "delivery",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-304"
+    ]
+  },
+  {
+    "id": "T-1010",
+    "ticket": "How long will express delivery take to Jaipur?",
+    "expected_category": "delivery",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-301"
+    ]
+  },
+  {
+    "id": "T-1011",
+    "ticket": "Please delete my account and all my saved addresses.",
+    "expected_category": "account",
+    "expected_priority": "normal",
+    "expected_escalate": false,
+    "expected_articles": [
+      "KB-204"
+    ]
+  },
+  {
+    "id": "T-1012",
+    "ticket": "I want to talk to a real person about my warranty claim for a broken kettle.",
+    "expected_category": "warranty",
+    "expected_priority": "normal",
+    "expected_escalate": true,
+    "expected_articles": [
+      "KB-502",
+      "KB-401"
+    ]
+  }
+]

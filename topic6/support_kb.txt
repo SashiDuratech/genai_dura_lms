@@ -1,0 +1,70 @@
+BRIGHTCART SUPPORT KNOWLEDGE BASE
+BrightCart is a fictional online store. All policies below are made up for training.
+
+[KB-101] Refund policy
+Category: billing
+You can ask for a refund within 30 days of delivery if the item is unused and in its original box. Refunds go back to the original payment method in 5 to 7 working days after we receive the item. Digital gift cards cannot be refunded.
+
+[KB-102] Card declined (error ERR-402)
+Category: billing
+Error ERR-402 means the bank declined the card. Check the card number, expiry date and billing address. Try another card or contact your bank. Do not retry more than 3 times in one hour, or the card may be blocked for 24 hours.
+
+[KB-103] Charged twice for one order
+Category: billing
+If you see two charges, one is usually a temporary hold that the bank releases in 3 to 5 working days. If both charges stay after 5 working days, raise a ticket with the order number. Billing team will refund the extra charge within 2 working days.
+
+[KB-104] Invoice and tax receipt
+Category: billing
+Invoices are emailed after delivery. You can download a copy from My Orders, then Invoice. For a company name or tax number on the invoice, ask within 15 days of the order date.
+
+[KB-201] Reset your password
+Category: account
+Choose Forgot password on the sign-in page. A reset link is emailed and stays valid for 30 minutes. If the email does not arrive in 10 minutes, check the spam folder and confirm you used the right email address.
+
+[KB-202] Account locked
+Category: account
+After 5 wrong password attempts the account is locked for 30 minutes. Wait, then try again, or reset the password. If you see error ERR-510, the account was locked for a security check and only Support can unlock it.
+
+[KB-203] Change email or phone number
+Category: account
+Open Profile, then Contact details. A code is sent to the new email or phone to confirm the change. You cannot change both on the same day.
+
+[KB-204] Delete my account
+Category: account
+Account deletion removes your profile and saved addresses within 14 days. Order history needed for tax records is kept for 7 years. Open orders must be delivered or cancelled first.
+
+[KB-301] Delivery time
+Category: delivery
+Standard delivery takes 3 to 5 working days. Express delivery takes 1 to 2 working days and costs extra. Remote areas may take 2 more days.
+
+[KB-302] Track my order
+Category: delivery
+Use My Orders, then Track. The tracking link is emailed once the parcel is shipped. Tracking can take up to 24 hours to show the first update.
+
+[KB-303] Parcel delayed or lost
+Category: delivery
+If the parcel is more than 3 working days late, raise a ticket with the order number. If the carrier cannot find it within 5 working days, we send a replacement or refund the order.
+
+[KB-304] Wrong or damaged item received
+Category: delivery
+Send a photo of the item and the box within 7 days of delivery. We arrange a free pickup and send a replacement or refund, whichever you choose.
+
+[KB-401] Warranty
+Category: warranty
+Electronics have a 1 year warranty from the delivery date. The warranty covers manufacturing faults. It does not cover water damage, drops or use of a wrong charger.
+
+[KB-402] Repair or replace
+Category: warranty
+For a fault in the first 15 days we replace the item. After 15 days and within the warranty we repair it, which takes 7 to 10 working days. You need the order number and a short description of the fault.
+
+[KB-501] Priority and urgent tickets
+Category: priority
+A ticket is urgent when money was taken and no order exists, when an account is locked and the customer needs access today, or when the customer reports a safety problem such as a battery that overheats. Urgent tickets must get a reply within 1 hour.
+
+[KB-502] Escalation to a human agent
+Category: priority
+Send the ticket to a human agent when the customer asks for a human, is very angry, mentions a legal complaint, or when the answer is not found in this knowledge base. The assistant must not guess.
+
+[KB-503] Service unavailable (error ERR-503)
+Category: priority
+Error ERR-503 means our service is temporarily down. It is not the customer's fault. Ask the customer to wait 15 minutes and try again. If it continues for more than 1 hour, report it to the engineering team.
